@@ -35,3 +35,26 @@ $ gem install bundler
 ```shell
 $ bundle init
 ```
+
+8. Install Cocoapods - https://cocoapods.org/
+9. Install fastlane - https://fastlane.tools/
+Check the versions https://rubygems.org/search?utf8=%E2%9C%93&query=cocoapods and update the `Gemfile`
+```
+# frozen_string_literal: true
+
+source "https://rubygems.org"
+
+git_source(:github) {|repo_name| "https://github.com/#{repo_name}" }
+
+gem "cocoapods", "1.9.3"
+gem "fastlane", "2.163.0"
+```
+
+```shell
+$ bundle install
+```
+
+10. Check the local gem versions
+```shell
+bundle exec gem list
+```
